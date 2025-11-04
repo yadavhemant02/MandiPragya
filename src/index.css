@@ -1,0 +1,14 @@
+body,
+body[data-scroll-locked] {
+  /* margin: 16px 0 !important; */
+  padding: 0 !important;
+  /* overflow: hidden; */
+  margin: 0%;
+}
+/* body {
+  margin: 0;
+} */
+
+.swal2-container {
+  z-index: 20000 !important;
+}
